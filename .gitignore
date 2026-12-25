@@ -33,3 +33,7 @@ local.properties
 .DS_Store
 *.apk
 *.aab
+
+# College circulars & student registration sheets
+*.xlsx
+*.docx
