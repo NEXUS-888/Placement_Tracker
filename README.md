@@ -40,8 +40,8 @@ Want to inspect the interface visually on your laptop before installing?
    uvicorn server:app --host 127.0.0.1 --port 8000
    ```
 2. Open either preview in your browser:
-   - **Interactive Phone Terminal Simulator**: [**`http://localhost:8000/preview`**](http://localhost:8000/preview)
-   - **Direct Mobile Web App**: [**`http://localhost:8000/mobile`**](http://localhost:8000/mobile)
+   - **Interactive Phone Terminal Simulator**: `http://localhost:8000/preview` *(local only after starting `uvicorn` above)*
+   - **Direct Mobile Web App**: `http://localhost:8000/mobile` *(local only after starting `uvicorn` above)*
 
 ---
 
@@ -53,7 +53,7 @@ Want to inspect the interface visually on your laptop before installing?
 
 ### 2. ⚡ 1-Tap Placement Clipboard Vault
 * **Problem**: Applying to 30+ campus drives means typing your USN, 10th%, 12th%, CGPA, and resume URL into repetitive Google Forms dozens of times.
-* **Solution**: A tactile, sticky identity strip with one-tap copy pills (`USN: 1DB23CS001`, `CGPA: 8.92`, `Resume Link`). Tap any pill to copy with instant tactile haptic feedback—fill forms in under 5 seconds.
+* **Solution**: A tactile, sticky identity strip with one-tap copy pills (example values: `USN: 1DB23CS001`, `CGPA: 8.92`, `Resume Link`). Tap any pill to copy with instant tactile haptic feedback—fill forms in under 5 seconds.
 
 ### 3. 🚨 Midnight Shortlist & Interview USN Alarms
 * Alerts dispatched immediately when test results or interview shortlists drop at midnight. If your USN is found in a shortlist announcement, high-priority heads-up notifications fire with celebratory banners.
@@ -86,7 +86,7 @@ Want to inspect the interface visually on your laptop before installing?
 
 ---
 
-## 🎨 Design Philosophy: "Non-AI-Slop"
+## 🎨 Design Philosophy: Terminal-First Craft
 
 * **Obsidian Canvas (`#090a0f`)**: Deep, glare-free dark mode engineered for high focus during late-night placement cycles.
 * **JetBrains Mono Tabular Typography**: Strict numeric alignment for USNs, compensation packages (`₹7.0 - 9.0 LPA`), and countdown timers (`tabular-nums`).
@@ -112,7 +112,7 @@ uvicorn server:app --host 127.0.0.1 --port 8000 --reload
 ```
 
 ### 3. Open in Browser
-Visit **`http://localhost:8000/preview`** or **`http://localhost:8000/mobile`**.
+Visit `http://localhost:8000/preview` or `http://localhost:8000/mobile` once the local server is running.
 
 ---
 
